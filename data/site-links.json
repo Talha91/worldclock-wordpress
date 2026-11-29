@@ -1,0 +1,52 @@
+{
+  "_note": "Internal links the writer may use. Taken from word-timezone.com/sitemap.xml. Links not in this file are removed from articles automatically. Paths are relative to SITE_URL.",
+  "tools": [
+    { "path": "/", "label": "World clock (home)", "use": "live local time in cities worldwide" },
+    { "path": "/calculator", "label": "Time zone converter / calculator", "use": "convert a time between any two zones" },
+    { "path": "/planner", "label": "Meeting planner", "use": "find overlapping working hours across zones" },
+    { "path": "/clocks", "label": "Multiple world clocks", "use": "keep several city clocks on one screen" },
+    { "path": "/world-map", "label": "Time zone world map", "use": "see zones and day/night on a map" },
+    { "path": "/dst", "label": "Daylight saving time guide", "use": "DST dates and which countries observe it" },
+    { "path": "/holidays", "label": "Public holidays by country", "use": "check holidays before scheduling" },
+    { "path": "/timezone", "label": "Time zones by country", "use": "list of countries and their zones" },
+    { "path": "/current-timezone", "label": "What is my time zone", "use": "detect the reader's own zone" },
+    { "path": "/iana-timezones", "label": "IANA time zone list", "use": "developer reference, tz database IDs" },
+    { "path": "/time-in-india", "label": "Current time in India (IST)", "use": "India time" },
+    { "path": "/est-time", "label": "Current Eastern Time (EST/EDT)", "use": "US Eastern time" },
+    { "path": "/embed", "label": "Embeddable clock widget", "use": "add a clock to a website" },
+    { "path": "/ist-to-est", "label": "IST to EST converter", "use": "India to US Eastern" },
+    { "path": "/est-to-ist", "label": "EST to IST converter", "use": "US Eastern to India" },
+    { "path": "/ist-to-pst", "label": "IST to PST converter", "use": "India to US Pacific" },
+    { "path": "/pst-to-ist", "label": "PST to IST converter", "use": "US Pacific to India" },
+    { "path": "/ist-to-cst", "label": "IST to CST converter", "use": "India to US Central" },
+    { "path": "/cst-to-ist", "label": "CST to IST converter", "use": "US Central to India" },
+    { "path": "/ist-to-utc", "label": "IST to UTC converter", "use": "India to UTC" },
+    { "path": "/utc-to-ist", "label": "UTC to IST converter", "use": "UTC to India" }
+  ],
+  "patterns": [
+    { "pattern": "/timezone/{country}", "use": "time zone page for one country" },
+    { "pattern": "/holidays/{country}", "use": "public holidays for one country" },
+    { "pattern": "/time-zone-ahead/{n}", "use": "zones that are n hours ahead (n = 1..12)" },
+    { "pattern": "/time-zone-behind/{n}", "use": "zones that are n hours behind (n = 1..12)" }
+  ],
+  "countries": [
+    "argentina", "australia", "austria", "bangladesh", "belgium", "brazil", "canada", "chile", "china", "colombia",
+    "czech-republic", "denmark", "egypt", "finland", "france", "germany", "greece", "hong-kong", "hungary", "india",
+    "indonesia", "ireland", "italy", "japan", "kenya", "kuwait", "malaysia", "mexico", "morocco", "nepal",
+    "netherlands", "new-zealand", "nigeria", "norway", "oman", "pakistan", "peru", "philippines", "poland", "portugal",
+    "qatar", "romania", "russia", "saudi-arabia", "singapore", "south-africa", "south-korea", "spain", "sri-lanka", "sweden",
+    "switzerland", "turkiye", "ukraine", "united-arab-emirates", "united-kingdom", "united-states", "viet-nam", "bahrain"
+  ],
+  "existingBlogPosts": [
+    "/blog/ist-to-est-conversion-guide",
+    "/blog/est-vs-edt",
+    "/blog/best-time-for-meetings-india-us",
+    "/blog/utc-vs-gmt",
+    "/blog/daylight-saving-time-2026-dates",
+    "/blog/how-many-time-zones-are-there",
+    "/blog/us-time-zones-explained",
+    "/blog/schedule-meetings-across-time-zones",
+    "/blog/india-standard-time-ist-explained",
+    "/blog/convert-time-zones-in-your-head"
+  ]
+}

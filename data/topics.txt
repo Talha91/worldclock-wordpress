@@ -1,0 +1,9 @@
+# Topic queue (optional). One topic per line; the agent publishes the FIRST line on the next run
+# and removes it from this file. When the queue is empty, it plans topics automatically.
+# Good sources: Search Console queries with impressions but no page, Google Trends rising queries.
+# Optional prefix to choose the WordPress category: dst: | meetings: | travel: | guide: | pair:
+#
+# Examples (delete the leading "# " to activate):
+# meetings: How to schedule a weekly standup for a team in India, UK and US
+# dst: What happens to India-US meeting times when the US changes clocks in March
+# guide: What does GMT+5 mean and which countries use it
