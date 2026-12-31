@@ -1,6 +1,6 @@
 # word-timezone.com — daily WordPress blog agent
 
-GitHub Actions publishes **one SEO blog post per day** to the word-timezone.com WordPress blog, fully automatic.
+GitHub Actions publishes **one SEO blog post per day** to the blog of [WordTimezone](https://word-timezone.com/), a free world clock, time zone converter and meeting planner, fully automatic.
 
 Each run:
 1. **Plans a topic** (no repeats, tracked in `data/history.json` + titles already on WordPress):
